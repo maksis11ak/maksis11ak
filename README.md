@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**maksis11ak/maksis11ak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hello, I'm Maks 👋
 
-Here are some ideas to get you started:
+Software engineer focused on:
+- Backend systems
+- Automation
+- Networking
+- CLI tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages
+- Go
+- Rust
+- Python
+- TypeScript
+
+## Current Goals
+- Build scalable infrastructure
+- Contribute to open source
+- Explore distributed systems
+
+## GitHub Analytics
+![Stats](https://github-readme-stats.vercel.app/api?username=maksis11ak&show_icons=true&theme=graywhite)
+
